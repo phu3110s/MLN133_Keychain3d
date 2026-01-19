@@ -13,7 +13,7 @@ const MLN133Website = () => {
     return (
         <div className="min-h-screen bg-gradient-to-br from-red-50 via-yellow-50 to-red-100">
             {/* Header */}
-            <header className="bg-gradient-to-r from-red-600 to-red-700 text-white shadow-lg">
+            <header className="bg-gradient-to-r from-red-400 to-red-500 text-white shadow-lg">
                 <div className="container mx-auto px-6 py-8">
                     <div className="flex items-center justify-between">
                         <div>
@@ -23,7 +23,7 @@ const MLN133Website = () => {
                         <div className="hidden md:block">
                             <div className="bg-white/20 backdrop-blur-sm rounded-lg px-6 py-3">
                                 <p className="text-sm">Sản phẩm sáng tạo</p>
-                                <p className="font-semibold">Đề tài chuyên sâu</p>
+                                <p className="font-semibold">Đề tài "Nhà nước xã hội chủ nghĩa"</p>
                             </div>
                         </div>
                     </div>
@@ -41,7 +41,7 @@ const MLN133Website = () => {
                                 <button
                                     key={section.id}
                                     onClick={() => setActiveSection(section.id)}
-                                    className={`flex items-center space-x-2 px-6 py-4 transition-all ${isActive ? 'bg-red-600 text-white' : 'text-gray-700 hover:bg-red-50'
+                                    className={`flex items-center space-x-2 px-6 py-4 transition-all ${isActive ? 'bg-red-500 text-white' : 'text-gray-700 hover:bg-red-50'
                                         }`}
                                 >
                                     <Icon size={20} />
@@ -181,7 +181,7 @@ const MLN133Website = () => {
                     <div className="max-w-5xl mx-auto">
                         <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
                             <div className="flex items-center space-x-3 mb-8">
-                                <div className="bg-red-600 text-white p-3 rounded-lg">
+                                <div className="bg-red-400 text-white p-3 rounded-lg">
                                     <Users size={28} />
                                 </div>
                                 <h2 className="text-3xl font-bold text-gray-800">Nội Dung Chi Tiết</h2>
@@ -335,8 +335,8 @@ const MLN133Website = () => {
             <footer className="bg-gray-800 text-white mt-20">
                 <div className="container mx-auto px-6 py-8">
                     <div className="text-center">
-                        <p className="text-gray-400">MLN133 - Những Vấn Đề Cơ Bản Về Chủ Nghĩa Mác-Lênin</p>
-                        <p className="text-gray-500 text-sm mt-2">Sản phẩm học tập và nghiên cứu</p>
+                        <p className="text-gray-400">MLN133 - Chủ nghĩa xã hội khoa học</p>
+                        <p className="text-gray-500 text-sm mt-2">Sản phẩm sáng tạo</p>
                     </div>
                 </div>
             </footer>
